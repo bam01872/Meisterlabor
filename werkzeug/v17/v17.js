@@ -109,7 +109,7 @@ const xfPz=L=>{const r=L.findIndex(l=>l[1]==='r');return r>0?r*.2-.02:undefined}
 /* Prüfschema: R = [[Stichwort, Text, 'ok'|'no'|'i'], …], E = [Ergebnis, 'ok'|'no'|'i'] am Schluss nach der Pause */
 function XPS(k,title,R,E){let o=T(24,32,title,'ein1');const n=R.length,rh=Math.min(44,(E?168:206)/Math.max(1,n));
  R.forEach((r,i)=>{const a=cl((k-.08-i*.6/n)/.12),y=50+i*rh;if(a<=0)return;const ic=r[2]==='ok'?OK(38,y+rh/2-2,11):r[2]==='no'?NO(38,y+rh/2-2,11):`<circle cx="38" cy="${F(y+rh/2-2)}" r="11" fill="var(--flow)"/><text x="38" y="${F(y+rh/2+3)}" text-anchor="middle" class="einw" style="font-size:14px">i</text>`;
-  let fs=Math.min(17,rh*.42);const lw=TW(r[0],fs);if(58+lw>462)fs=fs*404/lw;const tw=TW(r[0],fs)+8,av=462-58-tw,f2=r[1]?Math.min(fs,fs*av/Math.max(1,TW(r[1],fs))):fs;
+  let fs=Math.min(17,rh*.42);const lw=TW(r[0],fs)*1.1,mx=r[1]?294:394;if(lw>mx)fs=fs*mx/lw;const tw=TW(r[0],fs)*1.1+10,av=462-58-tw,f2=r[1]?Math.min(fs,fs*av/Math.max(1,TW(r[1],fs))):fs;
   o+=OP(a,ic+`<text x="58" y="${F(y+rh/2+4)}" style="font-size:${F(fs)}px;font-weight:700;fill:var(--ink)">${r[0]}</text>`+(r[1]?`<text x="${F(58+tw)}" y="${F(y+rh/2+4)}" style="font-size:${F(f2)}px;fill:var(--mute)">${r[1]}</text>`:''))});
  if(E){const a=cl((k-.78)/.12);if(a>0){const c=E[1]==='ok'?'var(--ok)':E[1]==='no'?'var(--red)':'var(--flow)',fs=TW(E[0],19)>420?Math.max(14,19*420/TW(E[0],19)):19;o+=POP(240,236,a,RC(20,216,440,40,`color-mix(in srgb,${c} 16%,var(--card))`,c,12,2)+`<text x="240" y="${F(242+fs*.05)}" text-anchor="middle" style="font-size:${F(fs)}px;font-weight:800;fill:var(--ink)">${E[0]}</text>`)}}
  return o}
