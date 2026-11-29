@@ -13,6 +13,9 @@ FILES=['v17.js','v17-reha-ueb.js','v17-reha-pa.js','v17-reha-vid.js']
 blk='<!--V17-->\n<style>'+rd('v17.css')+'</style>\n<script>(()=>{const {F,cl,ez,ph,T,RC,OP,POP,OK,NO,PER,DOC,ENV,TW,lsG,lsS,rfMark}=ML5.G;\n'+'\n'.join(rd(n) for n in FILES)+'\nwindow.V17={UEB,CASEM,VID,NS17,XSAY,caseM,xvPlay,cur:()=>xvP};})();</script>\n<!--/V17-->\n'
 mk='<style>/* ===== Version 6'
 assert mk in s;s=s.replace(mk,blk+mk,1)
+NEU17='<h3>🆕 Neu in Version 17</h3><ul><li>Recht und Handeln: Auf jeder Themenseite gibt es jetzt „🧩 Übungsaufgaben“ mit Fällen aus dem Betrieb. Du entscheidest, bestimmst oder formulierst und vergleichst mit dem Erwartungshorizont.</li><li>Jedes Thema zeigt seine Prüfungsaufgaben. Es gibt 12 neue Prüfungsaufgaben in Recht und Handeln.</li><li>🎬 Lösung als Video: Hast Du alle Lösungen einer Prüfungsaufgabe aufgedeckt, erklärt Dir ein kurzes Video die ganze Lösung Schritt für Schritt.</li><li>Die Themenseiten sind übersichtlicher: „Auf einen Blick“ mit den wichtigsten Zahlen, „Wichtiges“ in Abschnitten.</li><li>Beim Üben gibt es die Auswahl „Anwenden“.</li></ul>'
+if 'Neu in Version 17' not in s:
+  s=s.replace("<h3>🆕 Neu in Version 16</h3>",NEU17+"<h3>Version 16</h3>",1)
 open(p,'w',encoding='utf-8').write(s)
 sw=os.path.join(R,'sw.js');t=open(sw,encoding='utf-8').read();t=re.sub(r"meisterlabor-v\d+","meisterlabor-v"+str(APPV),t);open(sw,'w',encoding='utf-8').write(t)
 print('ok',APPV,len(s))

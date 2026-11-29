@@ -55,20 +55,6 @@ Object.assign(VID,{
  VP(2,'Schritt 3: Einigen sich beide nicht, entscheidet die Einigungsstelle.','Keine Einigung',[['§ 87 Abs. 2','Einigungsstelle','i']],['Spruch ersetzt die Einigung','i']),
  VR(3,'Schritt 4: 140 Arbeitnehmer liegen in der Stufe 101 bis 200.',[['§ 9 BetrVG: 101 bis 200 AN','h'],['7 Betriebsratsmitglieder','r']],['> 100 AN → Wirtschaftsausschuss']),
  VM('Merke: Technik, die überwachen kann, braucht den Betriebsrat.','box','§ 87 Abs. 1 Nr. 6 BetrVG','Kameras, Zeiterfassung, Software',['Erlaubt, weil nur Diebe gemeint sind','es zählt, ob die Technik überwachen kann','Es reicht, dass die Technik überwachen kann.'])],
-'Die Abrechnung von Herrn R.':()=>[
- VA('Herr R. ist 28, kinderlos und verdient 3.600 Euro brutto. Wie hoch sind die Beiträge?',['eur','per'],['Brutto 3.600 € im Monat','28 Jahre, kinderlos','RV 9,3 %, KV 8,75 %','PV 1,8 % + 0,6 %, AV 1,3 %']),
- VR(0,'Schritt 1: Jeder Zweig für sich. Der Kinderlosenzuschlag kommt nur zur Pflegeversicherung.',[['RV: 3.600 € · 9,3 % = 334,80 €','m'],['KV: 3.600 € · 8,75 % = 315,00 €','m'],['PV: 3.600 € · 2,4 % = 86,40 €','m'],['AV: 3.600 € · 1,3 % = 46,80 €','m'],['Summe = 783,00 €','r']],['= 21,75 % des Bruttos']),
- VR(1,'Schritt 2: Der Arbeitgeber zahlt keinen Kinderlosenzuschlag.',[['AG-Anteil = 9,3 % + 8,75 % + 1,8 % + 1,3 %','h'],['= 21,15 % · 3.600 €','m'],['= 761,40 €','r']]),
- VP(2,'Schritt 3: Die Unfallversicherung zahlt der Arbeitgeber allein, für Arbeitsunfälle, Wegeunfälle und Berufskrankheiten.','Unfallversicherung',[['Träger','Berufsgenossenschaft','i'],['Beitrag','nur Arbeitgeber','i'],['Versichert','Arbeit, Weg, Berufskrankheit','ok']],null),
- VT(3,'Schritt 4: Die ersten 6 Wochen zahlt der Arbeitgeber, danach die Krankenkasse Krankengeld.','8 Wochen krank',[['Beginn','Mo, 02.11.',.05],['Ende EFZG','nach 6 Wochen',.72,'var(--amber)'],['Ende','nach 8 Wochen',.95]],[.05,.72,'Entgeltfortzahlung']),
- VM('Merke: Kinderlose ab 23 zahlen 0,6 Prozent mehr Pflegebeitrag, allein.','eur','AN-Anteil kinderlos: 21,75 %','mit Kind: 21,15 %',['Zuschlag auch beim Arbeitgeber','den trägt nur der Arbeitnehmer','Den Kinderlosenzuschlag trägt nur der Arbeitnehmer.'])],
-'Minijob in der Reinigung':()=>[
- VA('Frau K. hat einen Minijob zum Mindestlohn. Wie viele Stunden darf sie arbeiten?',['eur','kal'],['Mindestlohn 2026: 13,90 €/h','Grenze 2026: 603 €','2027: 14,60 €/h, Grenze 633 €']),
- VR(0,'Schritt 1: Grenze durch Stundenlohn ergibt die Stunden. Nur volle Stunden zählen, also abrunden.',[['Stunden = Grenze / Stundenlohn','h'],['= 603 € / 13,90 €/h = 43,38 h','m'],['höchstens 43 h → 597,70 €','r']]),
- VR(1,'Schritt 2: 2027 steigen Mindestlohn und Grenze gemeinsam.',[['= 633 € / 14,60 €/h = 43,36 h','m'],['höchstens 43 h → 627,80 €','r']],['Grenze hängt am Mindestlohn']),
- VP(2,'Schritt 3: Wer regelmäßig mehr verdient, ist im Übergangsbereich bis 2.000 Euro.','Über der Grenze',[['Minijob','bis 603 €','i'],['Midijob','bis 2.000 €','i'],['Folge','versicherungspflichtig, geringere AN-Beiträge','i']],null),
- VP(3,'Schritt 4: Minijobber haben die gleichen Rechte wie andere Beschäftigte.','Rechte im Minijob',[['Urlaub','anteilig, bezahlt','ok'],['Krankheit','Entgeltfortzahlung','ok'],['Kündigung','Fristen und Schutz','ok']],['„Kein Urlaub im Minijob“ stimmt nicht','no']),
- VM('Merke: Stunden im Minijob = Grenze durch Stundenlohn, abgerundet.','eur','{Grenze|Stundenlohn} → abrunden','Minijobber haben Urlaub')],
 'Unfall an der Presse':()=>[
  VA('An der Presse ist die Lichtschranke überbrückt. Eine Mitarbeiterin verletzt sich und fällt 5 Tage aus.',['fab','hlm'],['Lichtschranke überbrückt','Quetschung an der Hand','5 Tage arbeitsunfähig','Unterweisung ohne Lichtschranke']),
  VP(0,'Schritt 1: Mehr als 3 Tage arbeitsunfähig, also anzeigen, binnen 3 Tagen, an die Berufsgenossenschaft.','Unfallanzeige',[['5 Tage','mehr als 3 Kalendertage','ok'],['Frist','3 Tage nach Kenntnis','i'],['An','Berufsgenossenschaft','i'],['Mit','Unterschrift Betriebsrat','i']],['Anzeigepflichtig','ok']),

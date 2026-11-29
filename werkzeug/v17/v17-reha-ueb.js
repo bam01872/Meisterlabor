@@ -7,10 +7,6 @@ UEB.push(
  ['Der Betriebsrat wurde angehört. Der Geschäftsführer übergibt das unterschriebene Original im Beisein einer Zeugin.',0,'Original mit Unterschrift, Zugang durch Übergabe mit Zeugin, Betriebsrat vorher angehört.'],
  ['Ein neuer Mitarbeiter ist im 4. Monat seiner sechsmonatigen Probezeit. Er erhält nach Anhörung des Betriebsrats eine schriftliche Kündigung mit 2 Wochen Frist.',0,'In der Probezeit gilt eine Frist von 2 Wochen (§ 622 Abs. 3 BGB). Das Kündigungsschutzgesetz greift erst nach 6 Monaten.'],
  ['Die Kündigung wird am Montag übergeben. Den Betriebsrat informiert die Personalabteilung am Dienstag.',1,'Der Betriebsrat muss vor der Kündigung angehört werden. Eine nachträgliche Information heilt das nicht (§ 102 BetrVG).']]},
-{f:'reha',m:0,id:'reha0-2',art:'b',t:'Bis wann läuft das Arbeitsverhältnis?',txt:'Herr A. ist seit 9 Jahren im Betrieb. Er bekommt die ordentliche Kündigung des Arbeitgebers am Dienstag, 10.03.2026, persönlich übergeben. Im Vertrag steht nur „gesetzliche Kündigungsfristen“.',fr:[
- ['An welchem Tag endet das Arbeitsverhältnis frühestens?',['31.05.2026','10.06.2026','30.06.2026','30.09.2026'],2],
- ['Bis wann muss Herr A. spätestens Klage einreichen, wenn er sich wehren will?',['24.03.2026','31.03.2026','01.04.2026','10.04.2026'],1]],
- st:['Betriebszugehörigkeit 9 Jahre, also gilt die Stufe „ab 8 Jahren“: 3 Monate zum Monatsende (§ 622 Abs. 2 BGB).','Die Frist läuft ab Zugang am 10.03.2026. Drei Monate später ist der 10.06.2026.','Es geht nur zum Monatsende: Das Arbeitsverhältnis endet am <b>Dienstag, 30.06.2026</b>.','Klagefrist 3 Wochen ab Zugang (§ 4 KSchG): Der Zugangstag zählt nicht mit, die Frist endet am gleichen Wochentag drei Wochen später, am <b>Dienstag, 31.03.2026</b>.']},
 {f:'reha',m:0,id:'reha0-3',art:'t',t:'Die Abmahnung vorbereiten',txt:'Ein Mitarbeiter Deiner Schicht kommt zum dritten Mal in vier Wochen ohne Entschuldigung zu spät. Die Personalleitung bittet Dich, die Abmahnung vorzubereiten. Nenne die Bestandteile einer Abmahnung und formuliere den Kernsatz für diesen Fall.',eh:[
  'Konkretes Fehlverhalten mit Datum und Uhrzeit beschreiben, z. B. „am 03.11., 10.11. und 24.11.2026 jeweils 20 bis 35 Minuten nach Schichtbeginn“.',
  'Die verletzte Pflicht benennen und das Verhalten rügen: pünktlicher Arbeitsbeginn nach dem Arbeitsvertrag.',
@@ -22,10 +18,6 @@ UEB.push(
  ['Herr T. hat am Montag Spätschicht bis 22:00 Uhr und am Dienstag Frühschicht ab 6:00 Uhr.',1,'Zwischen 22:00 und 6:00 Uhr liegen nur 8 Stunden. Nötig sind mindestens 11 Stunden Ruhezeit (§ 5 ArbZG).'],
  ['Bei 7 Stunden Arbeit plant ihr zwei Pausen zu je 15 Minuten.',0,'Bei mehr als 6 bis 9 Stunden sind 30 Minuten Pause Pflicht. Blöcke von mindestens 15 Minuten sind erlaubt (§ 4 ArbZG).'],
  ['Bei 9,5 Stunden Arbeit bekommt das Team 30 Minuten Pause.',1,'Bei mehr als 9 Stunden sind 45 Minuten Pause Pflicht (§ 4 ArbZG).']]},
-{f:'reha',m:1,id:'reha1-2',art:'b',t:'Wie viel Urlaub steht zu?',txt:'Rechne mit dem gesetzlichen Mindesturlaub nach dem Bundesurlaubsgesetz (24 Werktage bei 6 Arbeitstagen pro Woche).',fr:[
- ['Frau M. arbeitet in Teilzeit an 4 Tagen pro Woche. Wie viele Urlaubstage hat sie mindestens im Jahr?',['12 Tage','16 Tage','20 Tage','24 Tage'],1],
- ['Herr P. (5-Tage-Woche) beginnt am 01.09. Wie viele Urlaubstage hat er im Eintrittsjahr mindestens?',['5 Tage','6 Tage','7 Tage','20 Tage'],2]],
- st:['Umrechnung auf die Arbeitstage: 24 Werktage ÷ 6 × 4 Arbeitstage = <b>16 Urlaubstage</b> für Frau M.','Herr P. erfüllt die Wartezeit von 6 Monaten im Eintrittsjahr nicht mehr. Er bekommt Teilurlaub: 1/12 je vollem Monat (§ 5 BUrlG).','Jahresurlaub bei 5-Tage-Woche: 24 ÷ 6 × 5 = 20 Tage. September bis Dezember sind 4 volle Monate: 20 × 4 ÷ 12 = 6,67 Tage.','Bruchteile ab einem halben Tag werden aufgerundet: <b>7 Urlaubstage</b>.']},
 {f:'reha',m:1,id:'reha1-3',art:'t',t:'Schwanger in der Montage',txt:'Eine Mitarbeiterin aus der Montage teilt Dir mit, dass sie schwanger ist. Sie hebt regelmäßig Teile mit 12 kg und arbeitet im Wechsel in der Spätschicht bis 22 Uhr. Was veranlasst Du?',eh:[
  'Die Aufsichtsbehörde unverzüglich benachrichtigen (§ 27 MuSchG).',
  'Die Gefährdungsbeurteilung für ihren Arbeitsplatz konkretisieren und Schutzmaßnahmen festlegen (§ 10 MuSchG).',
@@ -53,10 +45,6 @@ UEB.push(
  ['Eine Mitarbeiterin ist seit 8 Wochen krank. Die Entgeltfortzahlung ist ausgelaufen.',0,'Nach 6 Wochen Entgeltfortzahlung durch den Arbeitgeber zahlt die Krankenkasse Krankengeld.'],
  ['Nach einer Bandscheibenoperation soll eine Reha die Erwerbsfähigkeit erhalten.',2,'Leistungen zur medizinischen Rehabilitation, die die Erwerbsfähigkeit erhalten sollen, trägt in der Regel die Rentenversicherung.'],
  ['Wegen eines Auftragseinbruchs wird in der Fertigung kurzgearbeitet.',3,'Kurzarbeitergeld zahlt die Agentur für Arbeit aus der Arbeitslosenversicherung.']]},
-{f:'reha',m:3,id:'reha3-2',art:'b',t:'Arbeitnehmeranteil berechnen',txt:'Bruttoentgelt 3.200 € im Monat, kein Wohnsitz in Sachsen. Rechne mit den Sätzen 2026: RV 9,3 %, KV 7,3 % + 1,45 % Zusatzbeitrag, PV 1,8 %, AV 1,3 %.',fr:[
- ['Wie hoch ist der Arbeitnehmeranteil zur Sozialversicherung für eine Mutter von einem Kind?',['338,40 €','560,00 €','676,80 €','696,00 €'],2],
- ['Wie hoch ist er für einen kinderlosen 30-Jährigen mit gleichem Brutto?',['676,80 €','696,00 €','715,20 €','783,00 €'],1]],
- st:['Arbeitnehmeranteil mit Kind: 9,3 % + 8,75 % + 1,8 % + 1,3 % = 21,15 %.','3.200 € × 21,15 % = <b>676,80 €</b>.','Kinderlose ab 23 Jahren zahlen 0,6 % Zuschlag zur Pflegeversicherung allein: 21,15 % + 0,6 % = 21,75 %.','3.200 € × 21,75 % = <b>696,00 €</b>.']},
 {f:'reha',m:3,id:'reha3-3',art:'t',t:'Die erste Abrechnung erklären',txt:'Ein neuer Mitarbeiter wundert sich über seine erste Abrechnung: „Warum bleibt vom Brutto so wenig übrig, und wer zahlt eigentlich was?“ Erkläre es ihm.',eh:[
  'Die fünf Zweige: Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.',
  'Kranken-, Pflege-, Renten- und Arbeitslosenversicherung zahlen Arbeitnehmer und Arbeitgeber etwa je zur Hälfte, zusammen gut 21 % für den Arbeitnehmer.',
@@ -70,10 +58,6 @@ UEB.push(
  ['Rotation, damit niemand länger als zwei Stunden am lauten Platz arbeitet',1,'Die Arbeit wird anders organisiert, die Lärmquelle bleibt.'],
  ['Zweihandschaltung an der Presse',0,'Die Schutzeinrichtung sorgt technisch dafür, dass die Hände außerhalb des Gefahrbereichs sind.'],
  ['Betriebsanweisung und jährliche Unterweisung',1,'Regeln und Information sind organisatorische Maßnahmen.']]},
-{f:'reha',m:4,id:'reha4-2',art:'b',t:'Anzeige und Ersthelfer',txt:'Am Montag, 09.11.2026, klemmt sich ein Mitarbeiter die Hand. Er ist danach bis einschließlich Donnerstag, 12.11.2026, arbeitsunfähig.',fr:[
- ['Muss der Unfall der Berufsgenossenschaft angezeigt werden?',['Ja, innerhalb von 3 Tagen','Nein, aber Eintrag ins Verbandbuch','Nein, gar nichts zu tun'],1],
- ['In der Halle arbeiten 64 Versicherte gleichzeitig. Wie viele Ersthelfer brauchst Du dort mindestens?',['5','6','7','10'],2]],
- st:['Anzeigepflichtig ist ein Unfall bei Arbeitsunfähigkeit von <b>mehr als 3 Kalendertagen</b>. Der Unfalltag zählt nicht mit.','Arbeitsunfähig ist er am 10., 11. und 12.11., also genau 3 Tage. Das ist nicht mehr als 3: keine Unfallanzeige.','Jede Verletzung gehört aber ins Verbandbuch (5 Jahre aufbewahren).','In Produktionsbetrieben mit mehr als 20 anwesenden Versicherten sind 10 % als Ersthelfer nötig: 64 × 10 % = 6,4.','Aufgerundet auf ganze Personen: <b>7 Ersthelfer</b>.']},
 {f:'reha',m:4,id:'reha4-3',art:'t',t:'Unterweisung an der Bandsäge',txt:'Eine neue Mitarbeiterin soll nächste Woche an der Bandsäge arbeiten. Du sollst sie unterweisen. Was gehört zu einer wirksamen Unterweisung?',eh:[
  'Vor Aufnahme der Tätigkeit unterweisen und danach regelmäßig, mindestens jährlich (§ 12 ArbSchG).',
  'Inhalt aus der Gefährdungsbeurteilung und der Betriebsanweisung der Maschine.',
@@ -119,10 +103,6 @@ UEB.push(
  ['Arbeit bis 20:00 Uhr in einem Betrieb mit nur einer Schicht.',0,'Jugendliche dürfen zwischen 6 und 20 Uhr beschäftigt werden (§ 14 JArbSchG).'],
  ['Nach einem Berufsschultag mit 6 Unterrichtsstunden zu 45 Minuten soll sie noch in den Betrieb kommen (einmal in der Woche).',1,'An einem Berufsschultag mit mehr als 5 Unterrichtsstunden darf sie einmal in der Woche nicht mehr beschäftigt werden (§ 9 JArbSchG).'],
  ['Ende am Donnerstag um 19:00 Uhr, Beginn am Freitag um 7:00 Uhr.',0,'Dazwischen liegen 12 Stunden Freizeit. Das ist genau das Minimum (§ 13 JArbSchG).']]},
-{f:'reha',m:7,id:'reha7-2',art:'b',t:'Vergütung und Probezeit',txt:'Dein Betrieb ist nicht tarifgebunden. Ein Auszubildender beginnt seine Ausbildung im Jahr 2026.',fr:[
- ['Wie hoch ist die Mindestausbildungsvergütung im 2. Ausbildungsjahr?',['724 €','854 €','977 €','1.014 €'],1],
- ['Welche Probezeit darf im Ausbildungsvertrag stehen?',['2 Wochen','3 Monate','6 Monate','gar keine'],1]],
- st:['Mindestausbildungsvergütung bei Beginn 2026 (§ 17 BBiG): 724 € im 1. Jahr, im 2. Jahr 18 % mehr: 724 € × 1,18 = <b>854 €</b> (gerundet).','Die Probezeit beträgt mindestens 1 und höchstens 4 Monate (§ 20 BBiG). Von den Antworten passt nur <b>3 Monate</b>.']},
 {f:'reha',m:7,id:'reha7-3',art:'t',t:'Der erste Ausbildungstag',txt:'Nächste Woche beginnt ein 16-jähriger Auszubildender bei Dir. Was musst Du vorher klären und am ersten Tag tun?',eh:[
  'Ausbildungsvertrag schriftlich vor Beginn, Eintragung bei der IHK beantragt.',
  'Bescheinigung über die ärztliche Erstuntersuchung liegt vor (§ 32 JArbSchG).',
@@ -135,10 +115,6 @@ UEB.push(
  ['Ein Trainer schult Deine Mitarbeiter einen Tag lang in Tabellenkalkulation.',2,'Geschuldet ist die Schulung als Tätigkeit, nicht ein bestimmter Lernerfolg.'],
  ['Der Betrieb bestellt 500 Normschrauben beim Großhändler.',0,'Übergabe und Eigentum gegen Kaufpreis (§ 433 BGB).'],
  ['Ein Malerbetrieb streicht die Halle neu.',1,'Geschuldet ist das fertige Werk, die gestrichene Halle.']]},
-{f:'reha',m:8,id:'reha8-2',art:'b',t:'Wann verjährt der Anspruch?',txt:'Zwei Fälle aus dem Einkauf.',fr:[
- ['Eine neue Maschine wird am Dienstag, 12.05.2026, geliefert. Bis wann verjähren die Mängelansprüche?',['12.05.2027','12.05.2028','31.12.2028','12.05.2031'],1],
- ['Eine Reparaturrechnung Deines Betriebs an einen Kunden ist am 15.03.2026 fällig. Wann verjährt die Zahlungsforderung?',['15.03.2028','31.12.2028','15.03.2029','31.12.2029'],3]],
- st:['Mängelansprüche beim Kauf beweglicher Sachen verjähren in 2 Jahren ab Ablieferung (§ 438 BGB): <b>12.05.2028</b>.','Die Zahlungsforderung unterliegt der regelmäßigen Verjährung von 3 Jahren (§ 195 BGB).','Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist: 31.12.2026. Plus 3 Jahre: <b>31.12.2029</b>.']},
 {f:'reha',m:8,id:'reha8-3',art:'t',t:'Lieferung drei Wochen zu spät',txt:'Ein Lieferant liefert bestellte Bauteile drei Wochen nach dem vereinbarten Termin. Die Montage stand zwei Tage still. Was muss vorliegen, damit Dein Betrieb Schadensersatz wegen Verzug verlangen kann, und was tust Du jetzt?',eh:[
  'Die Leistung war fällig und wurde nicht erbracht.',
  'Mahnung, außer der Liefertermin war nach dem Kalender bestimmt (dann ist sie entbehrlich, § 286 Abs. 2 BGB).',
@@ -151,10 +127,6 @@ UEB.push(
  ['Leckagen suchen und abdichten, die Mitarbeiter schulen.',1,'Umsetzen der geplanten Maßnahmen.'],
  ['Den Verbrauch messen und ein internes Audit durchführen.',2,'Prüfen, ob das Ziel erreicht ist.'],
  ['In der Managementbewertung das Ziel für das nächste Jahr anpassen.',3,'Handeln: aus dem Ergebnis lernen und verbessern.']]},
-{f:'reha',m:9,id:'reha9-2',art:'b',t:'Was bringt die LED-Umrüstung?',txt:'In der Halle hängen 60 Leuchten mit je 150 W. Sie werden durch LED-Leuchten mit je 70 W ersetzt. Die Beleuchtung läuft 4.000 Stunden im Jahr, Strom kostet 0,22 €/kWh.',fr:[
- ['Wie viel Energie spart der Betrieb im Jahr?',['4.800 kWh','16800 kWh','19200 kWh','36 000 kWh'],2],
- ['Wie viel Geld spart er im Jahr?',['422,40 €','1.056,00 €','4.224,00 €','8.448,00 €'],2]],
- st:['Leistung je Leuchte gespart: 150 W − 70 W = 80 W.','Alle Leuchten: 60 × 80 W = 4.800 W = 4,8 kW.','Energie im Jahr: 4,8 kW × 4.000 h = <b>19200 kWh</b>.','Kosten: 19200 kWh × 0,22 €/kWh = <b>4.224,00 €</b> im Jahr.']},
 {f:'reha',m:9,id:'reha9-3',art:'t',t:'Umweltaspekte in der Lackiererei',txt:'Dein Chef fragt, wo in Deiner Abteilung, der Lackiererei, die wichtigsten Umweltaspekte liegen und was Du sofort tun kannst.',eh:[
  'Lösemittel-Emissionen: auf lösemittelarme Lacke oder Wasserlacke umstellen.',
  'Lackreste und Gebinde sind gefährlicher Abfall: getrennt sammeln und an einen zugelassenen Entsorger geben.',
@@ -167,10 +139,6 @@ UEB.push(
  ['Eine defekte Bohrmaschine geht kaputt, sonst entsteht kein Schaden.',1,'Für den Schaden am fehlerhaften Produkt selbst haftet der Hersteller nicht nach dem ProdHaftG. Hier helfen die Mängelrechte aus dem Kaufvertrag.'],
  ['Eine fehlerhafte Pumpe beschädigt die Produktionsanlage eines Kunden.',1,'Gewerblich genutzte Sachen sind ausgenommen. In Betracht kommt die Produzentenhaftung nach § 823 BGB, die Verschulden verlangt.'],
  ['Ein Warnhinweis fehlt, ein Nutzer verletzt sich deshalb.',0,'Instruktionsfehler: Das Produkt bietet nicht die Sicherheit, die man erwarten darf.']]},
-{f:'reha',m:10,id:'reha10-2',art:'b',t:'Wie viel wird ersetzt?',txt:'Ein fehlerhafter Wasserkocher beschädigt in einer Wohnung Möbel. Der private Sachschaden beträgt 2.400 €.',fr:[
- ['Der Wasserkocher wurde am 15.10.2026 in Verkehr gebracht. Wie viel ersetzt der Hersteller nach dem ProdHaftG?',['0 €','1.200 €','1.900 €','2.400 €'],2],
- ['Ein baugleicher Wasserkocher wurde am 15.01.2027 in Verkehr gebracht. Wie viel ersetzt er jetzt?',['0 €','1.900 €','2.400 €','2.900 €'],2]],
- st:['Maßgeblich ist der Tag des Inverkehrbringens, nicht der Tag des Schadens.','Vor dem 09.12.2026: altes Recht mit 500 € Selbstbehalt. 2.400 € − 500 € = <b>1.900 €</b>.','Ab dem 09.12.2026: neues Produkthaftungsgesetz ohne Selbstbehalt: <b>2.400 €</b>.']},
 {f:'reha',m:10,id:'reha10-3',art:'t',t:'Eine Schutzhaube löst sich',txt:'Ein Kunde meldet, dass sich bei Eurem Winkelschleifer die Schutzhaube löst. Noch ist niemand verletzt. Was tust Du als Meister?',eh:[
  'Meldung dokumentieren und die betroffene Charge oder Seriennummern ermitteln.',
  'Lagerbestand sperren und die Auslieferung stoppen.',
@@ -183,10 +151,6 @@ UEB.push(
  ['Eine Liste mit Krankheitsdiagnosen liegt offen auf dem Schreibtisch im Meisterbüro.',1,'Gesundheitsdaten sind besonders geschützt (Art. 9). Diagnosen braucht der Betrieb gar nicht, und offen liegen dürfen sie schon gar nicht.'],
  ['Der Meister fragt in einer privaten Messenger-Gruppe, wer morgen krank ist.',1,'Private Messenger sind für Personalthemen tabu: Gesundheitsdaten, fremde Server, kein Zugriffsschutz.'],
  ['Die Personalabteilung speichert die Bankverbindung für die Lohnzahlung.',0,'Die Daten sind für die Erfüllung des Arbeitsvertrags nötig (Art. 6 Abs. 1 b).']]},
-{f:'reha',m:11,id:'reha11-2',art:'b',t:'Frist und Bußgeld',txt:'Am Dienstag, 10.11.2026, um 14:00 Uhr erfährt die Geschäftsleitung, dass ein unverschlüsselter Laptop mit Personaldaten gestohlen wurde.',fr:[
- ['Bis wann muss die Meldung an die Aufsichtsbehörde spätestens raus?',['Mittwoch, 11.11., 14:00 Uhr','Freitag, 13.11., 14:00 Uhr','Montag, 16.11., 14:00 Uhr','Dienstag, 24.11.'],1],
- ['Ein Unternehmen mit 800 Mio. € Jahresumsatz begeht einen schweren Verstoß. Wie hoch kann das Bußgeld höchstens sein?',['10 Mio. €','16 Mio. €','20 Mio. €','32 Mio. €'],3]],
- st:['Meldung unverzüglich, möglichst binnen 72 Stunden nach Kenntnis (Art. 33 DSGVO). Die Frist läuft auch am Wochenende.','Dienstag 14:00 Uhr + 72 Stunden = <b>Freitag, 13.11.2026, 14:00 Uhr</b>.','Schwere Verstöße: bis 20 Mio. € oder 4 % des weltweiten Jahresumsatzes, je nachdem, was höher ist.','4 % von 800 Mio. € = 32 Mio. €. Das ist mehr als 20 Mio. €: höchstens <b>32 Mio. €</b>.']},
 {f:'reha',m:11,id:'reha11-3',art:'t',t:'Auskunft verlangt',txt:'Ein Mitarbeiter will wissen, welche Daten der Betrieb über ihn gespeichert hat. Er fragt Dich, wie das geht. Was ist zu tun?',eh:[
  'Er hat ein Auskunftsrecht (Art. 15 DSGVO). Die Auskunft ist grundsätzlich binnen eines Monats zu erteilen.',
  'Den Antrag an die Personalabteilung und den Datenschutzbeauftragten weitergeben.',
@@ -199,10 +163,6 @@ UEB.push(
  ['Ein Mitarbeiter kommt zum ersten Mal 15 Minuten zu spät.',2,'Ein erstmaliges, leichtes Fehlverhalten rechtfertigt keine Kündigung. Erst rügen und warnen.'],
  ['Ein Mitarbeiter schlägt im Streit einen Kollegen.',0,'Eine Tätlichkeit im Betrieb ist ein typischer wichtiger Grund.'],
  ['Wegen eines dauerhaften Auftragsrückgangs fällt ein Arbeitsplatz weg.',1,'Betriebsbedingte Gründe tragen nur eine ordentliche Kündigung mit Sozialauswahl.']]},
-{f:'reha',m:12,id:'reha12-2',art:'b',t:'Abfindung und Frist',txt:'Zwei Fragen zur Beendigung.',fr:[
- ['Eine Mitarbeiterin ist seit 7 Jahren und 8 Monaten im Betrieb, Monatsverdienst 3.000 €. Sie erhält eine betriebsbedingte Kündigung mit Abfindungsangebot nach § 1a KSchG. Wie hoch ist die Abfindung?',['10.500 €','11.500 €','12.000 €','24.000 €'],2],
- ['Die Geschäftsleitung erfährt am Montag, 02.11.2026, von einem Diebstahl. Bis wann muss die fristlose Kündigung zugehen?',['Freitag, 06.11.2026','Montag, 16.11.2026','Mittwoch, 02.12.2026','sofort am 02.11.2026'],1]],
- st:['§ 1a KSchG: 0,5 Monatsverdienste je Beschäftigungsjahr. Mehr als 6 Monate werden auf ein volles Jahr aufgerundet: 7 Jahre 8 Monate → 8 Jahre.','0,5 × 3.000 € × 8 = <b>12.000 €</b>.','Die fristlose Kündigung muss binnen 2 Wochen ab Kenntnis zugehen (§ 626 Abs. 2 BGB).','Kenntnis am Montag, 02.11.2026, plus 2 Wochen: <b>Montag, 16.11.2026</b>.']},
 {f:'reha',m:12,id:'reha12-3',art:'t',t:'Wie läuft ein Arbeitsgerichtsverfahren?',txt:'Ein Mitarbeiter hat eine Kündigung bekommen und fragt Dich, wie ein Verfahren vor dem Arbeitsgericht abläuft und was es kostet. Erkläre es ihm.',eh:[
  'Kündigungsschutzklage innerhalb von 3 Wochen nach Zugang (§ 4 KSchG).',
  'Zuerst eine Güteverhandlung vor dem Vorsitzenden. Scheitert sie, folgt der Kammertermin mit zwei ehrenamtlichen Richtern.',
