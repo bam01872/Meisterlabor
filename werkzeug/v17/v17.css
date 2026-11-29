@@ -1,0 +1,55 @@
+/* ===== Version 17: Übungsaufgaben, Prüfungsaufgaben am Thema, Lösungsvideos, Nachschlagen ===== */
+.u17w{margin-top:14px}
+.u17h2{font-size:19px;margin:18px 0 4px}
+.u17{margin:12px 0}
+.u17k{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.u17a{background:var(--acc)}
+.u17s{font-size:13px;color:var(--ok);font-weight:700}
+.q p.u17t{font-size:17px;font-weight:700;margin:2px 0 6px}
+.q p.u17x{font-weight:400;margin:0 0 8px}
+.q p.u17i{font-weight:600;margin:10px 0 4px}
+.u17o{display:flex;flex-wrap:wrap;gap:6px}
+.u17o .opt.u17b{display:inline-block;width:auto;margin:2px 0;min-height:42px}
+.u17sum{font-weight:700;margin-top:8px}
+.u17eh{margin-top:8px}
+.q p.u17h{font-weight:700;margin:6px 0}
+.u17c{display:flex;gap:8px;align-items:flex-start;margin:6px 0;text-align:left}
+.u17c input{margin-top:5px;accent-color:var(--acc);flex:none}
+.u17 textarea{width:100%;box-sizing:border-box;min-height:84px;font:inherit;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);color:var(--ink)}
+.u17st{margin-top:10px;border-top:1px solid var(--line);padding-top:4px}
+.u17st summary{cursor:pointer;font-weight:700;color:var(--acc);min-height:44px;display:flex;align-items:center}
+.u17ol{margin:4px 0 8px;padding-left:24px}
+.u17ol li{margin:6px 0;text-align:left}
+.u17nx{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.u17pl{display:flex;flex-wrap:wrap;gap:6px}
+.u17p .exi{font-weight:700}
+.u17th{margin:-2px 0 8px}
+/* Nachschlagen */
+.n17b{margin:2px 0 12px}
+.n17h{font-size:15px;margin:0 0 8px;color:var(--mute);font-weight:700}
+.n17t{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.n17t div{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:8px 10px;background:var(--card);min-width:0}
+.n17t b{display:block;font-size:18px;line-height:1.2;color:var(--ink)}
+.n17t span{display:block;font-size:14px;color:var(--mute);line-height:1.35;text-align:left;hyphens:manual}
+.n17g{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--acc);margin:14px 0 2px;font-weight:800}
+.wib.n17 ul{margin:2px 0 6px}
+.wib.n17 li{text-align:left}
+.wib.n17 li b{color:var(--ink)}
+.n17p{display:inline-block;font-size:12.5px;line-height:1.3;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:0 5px;margin:0 2px;vertical-align:1px}
+/* Lösungsvideo */
+.xvw{margin:12px 0}
+.xvh{flex-wrap:nowrap}
+.xvh .xvt{white-space:nowrap}
+.xvs{margin-left:auto;display:flex;align-items:center;gap:6px;white-space:nowrap;color:var(--mute);font-size:14px}
+.xvc{border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-variant-numeric:tabular-nums;color:var(--ink)}
+@media (max-width:480px){.xvh{flex-wrap:wrap;row-gap:2px}.xvh .xvt{order:1}.xvh .einx{order:2;margin-left:auto}.xvs{order:3;flex-basis:100%;margin-left:0}}
+@media(min-width:900px){
+ .xvp{width:100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:24px;grid-template-rows:auto auto auto 1fr;align-items:start;padding:14px 18px 16px}
+ .xvp>.einh{grid-column:1/-1}
+ .xvp>.einsv{grid-column:1;grid-row:2/6}
+ .xvp>.einbar{grid-column:2;grid-row:2;margin-top:4px}
+ .xvp>.einc{grid-column:2;grid-row:3;font-size:19px;line-height:1.45}
+ .xvp>.einctl{grid-column:2;grid-row:4}
+}
+.u17p{display:inline-flex;align-items:center;gap:6px;text-align:left}
+#view .u17 .u17i,#view .u17 .u17h,#view .u17 .u17t{text-align:left;-webkit-hyphens:manual;hyphens:manual}

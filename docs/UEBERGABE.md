@@ -106,3 +106,11 @@ Seit 15.11.2026 liegen im Repo:
 - `werkzeug/backup.py`: Sicherungsskript (Standard-Repo bam01872/Meisterlabor). Aufruf: `BACKUP_ZIEL=/mnt/project-files/backup python3 werkzeug/backup.py`. Legt Bundle, App-ZIP und alle PRs ab; Markus lädt monatlich auf Zuruf „Backup herunterladen“ die Monatsdatei.
 
 Nicht im Repo, nur im Projektordner von „Lernlabor v2“: die Dozentenversion (`meisterlabor/dozent/meisterlabor_dozent.html`, nie ins Repo; lässt sich jederzeit aus `index.html` mit `DOZENT=true` neu bauen), die alte Sicherung vom 08.11. und alte Stände Version 2 bis 4. Diese werden nicht gebraucht.
+
+## 8. Version 17: Übungsaufgaben, Prüfungsaufgaben am Thema, Lösungsvideos (29.11.2026)
+
+- Quellen in `werkzeug/v17/`: `v17.js` (Motor), `v17.css`, je Fach `v17-<fach>-ueb.js` (Übungsaufgaben `UEB`, Zuordnung bestehender Prüfungsaufgaben `CASEM`, Themenseiten `NS17`), `v17-<fach>-pa.js` (neue Prüfungsaufgaben, hinten an `CASES` angehängt, Titel eindeutig), `v17-<fach>-vid.js` (Videos `VID` nach Titel). Einbauen mit `python3 werkzeug/v17/einbauen.py` (ersetzt den Block `<!--V17-->`, setzt APPV, sw.js und „Was ist neu“). Braucht den Export `ML5.G`.
+- Übungsformen: `e` Entscheiden, `b` Bestimmen (Zahl/Datum, Lösung Schritt für Schritt), `t` Formulieren (Erwartungshorizont). Lernstand unter `meisterlabor-ueb`.
+- Videos im Lernlabor-Format „Lösung erklärt“ (SVG 480×270, Szenen Aufgabe/Schritt/Merke, Pause vor dem Ergebnis, Vorlesen). Kurzformen `VA`, `VR`, `VP`, `VT`, `VM`.
+- ReHa fertig (Markus, 29.11.2026): **in ReHa keine Rechenaufgaben**, besser Verständnisaufgaben und Fallbeispiele. Deshalb 29 Übungsaufgaben (ohne Rechen-Bestimmen), 12 neue Prüfungsaufgaben, 25 Videos. Sozialversicherung & Entgelt hat noch keine Prüfungsaufgabe.
+- Nächste Pakete: BeHa, MIKP, ZiB, jeweils mit Vorschau und Häkchenliste.
