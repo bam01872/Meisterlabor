@@ -2,7 +2,7 @@
 """Baut die Version-17-Bausteine (werkzeug/v17/, ab v17) in index.html ein. Mehrfach aufrufbar.
 Aufruf im Repo-Ordner: python3 werkzeug/v17/einbauen.py"""
 import os,re
-APPV,APPD=18,'29.11.2026'
+APPV,APPD=19,'29.11.2026'
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 W=os.path.join(R,'werkzeug','v17')
 rd=lambda n:open(os.path.join(W,n),encoding='utf-8').read()
@@ -19,6 +19,9 @@ if 'Neu in Version 17' not in s:
 NEU18='<h3>🆕 Neu in Version 18</h3><ul><li>Betriebswirtschaftliches Handeln: Auf jeder Themenseite gibt es jetzt „🧩 Übungsaufgaben“, dazu neue Prüfungsaufgaben mit Lösungsvideo.</li><li>Die Themenseiten in Betriebswirtschaftlichem Handeln sind übersichtlicher: „Auf einen Blick“ und „Wichtiges“ in Abschnitten.</li></ul>'
 if 'Neu in Version 18' not in s:
   s=s.replace("<h3>🆕 Neu in Version 17</h3>",NEU18+"<h3>Version 17</h3>",1)
+NEU19='<h3>🆕 Neu in Version 19</h3><ul><li>Information, Kommunikation und Planung: Auf jeder Themenseite gibt es jetzt „🧩 Übungsaufgaben“, dazu neue Prüfungsaufgaben mit Lösungsvideo.</li><li>Die Themenseiten in Information, Kommunikation und Planung sind übersichtlicher: „Auf einen Blick“ und „Wichtiges“ in Abschnitten.</li></ul>'
+if 'Neu in Version 19' not in s:
+  s=s.replace("<h3>🆕 Neu in Version 18</h3>",NEU19+"<h3>Version 18</h3>",1)
 open(p,'w',encoding='utf-8').write(s)
 sw=os.path.join(R,'sw.js');t=open(sw,encoding='utf-8').read();t=re.sub(r"meisterlabor-v\d+","meisterlabor-v"+str(APPV),t);open(sw,'w',encoding='utf-8').write(t)
 print('ok',APPV,len(s))
