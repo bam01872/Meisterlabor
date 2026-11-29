@@ -101,9 +101,9 @@ const xfW=(s,fs)=>xfParts(s).reduce((a,p)=>a+(typeof p==='string'?TW(p,fs):Math.
 function xfLine(x,y,s,fs,col,wt){const P=xfParts(s);let cx=x,o='';P.forEach(p=>{if(typeof p==='string'){o+=`<text x="${F(cx)}" y="${F(y)}" style="font-size:${fs}px;font-weight:${wt};fill:${col};white-space:pre">${p}</text>`;cx+=TW(p,fs)}
   else{const f2=fs*.85,wd=Math.max(TW(p.n,f2),TW(p.d,f2))+12,m=cx+wd/2;o+=`<text x="${F(m)}" y="${F(y-fs*.48)}" text-anchor="middle" style="font-size:${F(f2)}px;font-weight:${wt};fill:${col}">${p.n}</text><path d="M${F(cx+2)} ${F(y-fs*.3)}h${F(wd-4)}" stroke="${col}" stroke-width="1.6"/><text x="${F(m)}" y="${F(y+fs*.62)}" text-anchor="middle" style="font-size:${F(f2)}px;font-weight:${wt};fill:${col}">${p.d}</text>`;cx+=wd}});return o}
 /* Rechnungs-Szene: L = [[Text, 'h'|'m'|'r'], …], H = graue Hinweise; Zeile i erscheint ab k = i · 0,2 */
-function XFX(k,L,H=[],top){const FS={h:24,m:19,r:24},hasF=L.some(l=>/\{/.test(l[0])),lh=l=>FS[l[1]]*(hasF&&/\{/.test(l[0])?2.1:1.55);
+function XFX(k,L,H=[],top){const FS={h:24,m:19,r:24},fr=l=>!!l&&/\{/.test(l[0]),lh=(l,i)=>FS[l[1]]*(fr(l)||fr(L[i+1])?2.35:1.55);
  let sc=1;for(const s of [1,.88,.78,.7]){sc=s;if(L.every(l=>xfW(l[0],FS[l[1]]*s)<=440)&&(H||[]).every(h=>TW(h,18*s)<=440))break}
- let y=(top||34)+FS[L[0][1]]*sc,o=top?'':'';L.forEach((l,i)=>{const a=cl((k-i*.2)/.15),fs=FS[l[1]]*sc;if(a>0)o+=OP(a,xfLine(24,y,l[0],fs,l[1]==='r'?'var(--ok)':'var(--ink)',l[1]==='m'?600:700));y+=lh(l)*sc});
+ let y=(top||34)+FS[L[0][1]]*sc,o=top?'':'';L.forEach((l,i)=>{const a=cl((k-i*.2)/.15),fs=FS[l[1]]*sc;if(a>0)o+=OP(a,xfLine(24,y,l[0],fs,l[1]==='r'?'var(--ok)':'var(--ink)',l[1]==='m'?600:700));y+=lh(l,i)*sc});
  const a2=cl((k-L.length*.2)/.15);(H||[]).forEach((h,j)=>{if(a2>0)o+=OP(a2,`<text x="24" y="${F(y+6+j*26)}" style="font-size:${F(18*sc)}px;fill:var(--mute)">${h}</text>`)});return o}
 const xfPz=L=>{const r=L.findIndex(l=>l[1]==='r');return r>0?r*.2-.02:undefined};
 /* Prüfschema: R = [[Stichwort, Text, 'ok'|'no'|'i'], …], E = [Ergebnis, 'ok'|'no'|'i'] am Schluss nach der Pause */

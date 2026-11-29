@@ -185,4 +185,20 @@ Object.assign(VID,{
  VP(2,'Schritt 3: Vorher den Betriebsrat anhören. Bei fristloser Kündigung hat er 3 Tage.','Betriebsrat',[['§ 102 BetrVG','vorher anhören','ok'],['Bedenken','spätestens in 3 Tagen','i']],null),
  VR(3,'Schritt 4: Hilfsweise ordentlich: nach 12 Jahren 5 Monate zum Monatsende.',[['16.11.2026 + 5 Monate = 16.04.2027','m'],['Ende: 30.04.2027','r']],['§ 622 Abs. 2 BGB']),
  VM('Merke: Fristlos nur binnen zwei Wochen ab Kenntnis. Dazu immer die Abwägung.','kal','§ 626 Abs. 2: 2 Wochen ab Kenntnis','Betriebsrat: 3 Tage',['Frist ab dem Vorfall','es zählt die Kenntnis','Die zwei Wochen laufen ab Kenntnis, nicht ab dem Vorfall.'])]
+,
+'Sturz auf dem Heimweg':()=>[
+ VA('Herr B. stürzt auf dem Heimweg, Frau D. beim Fußball am Wochenende. Wer ist zuständig, wer zahlt?',['per','hlm'],['Herr B.: direkter Heimweg, Fahrrad','7 Wochen arbeitsunfähig','Frau D.: Freizeitunfall']),
+ VP(0,'Schritt 1: Der direkte Weg von und zur Arbeit ist versichert. Zuständig ist die Berufsgenossenschaft.','Wegeunfall?',[['Weg','direkt nach Hause','ok'],['Versicherung','gesetzliche Unfallversicherung','ok'],['Träger','Berufsgenossenschaft','i']],['Wegeunfall: BG zuständig','ok']),
+ VP(1,'Schritt 2: Mehr als 3 Tage arbeitsunfähig heißt: Der Betrieb erstattet eine Unfallanzeige.','Unfallanzeige',[['Arbeitsunfähig','7 Wochen > 3 Tage','ok'],['Anzeige','an die BG','i']],['Unfallanzeige nötig','ok']),
+ VT(2,'Schritt 3: Sechs Wochen zahlt der Arbeitgeber weiter, danach die Berufsgenossenschaft Verletztengeld.','Wer zahlt Herrn B.?',[['Unfall','Woche 0',.08],['Ende Entgeltfortzahlung','Woche 6',.72,'var(--amber)'],['wieder fit','Woche 7',.92,'var(--ok)']],[.08,.72,'6 Wochen Arbeitgeber, dann Verletztengeld']),
+ VP(3,'Schritt 4: Bei Frau D. ist es ein Freizeitunfall. Nach der Entgeltfortzahlung zahlt die Krankenkasse Krankengeld.','Frau D.',[['Unfall','privat','no'],['6 Wochen','Arbeitgeber','i'],['danach','Krankengeld der Krankenkasse','i']],null),
+ VP(4,'Schritt 5: Ein privater Umweg unterbricht den Versicherungsschutz. Umwege für Kinderbetreuung oder Fahrgemeinschaft bleiben versichert.','Wann nicht versichert?',[['Einkauf, Kneipe','privater Umweg','no'],['Kita, Fahrgemeinschaft','bleibt versichert','ok']],null),
+ VM('Merke: Arbeit und Arbeitsweg zahlt die Berufsgenossenschaft, Freizeit die Krankenkasse.','hlm','nach 6 Wochen: Verletztengeld','Freizeitunfall: Krankengeld',['Nach 6 Wochen zahlt die Krankenkasse','bei Wegeunfall zahlt die BG','Beim Wegeunfall zahlt die Berufsgenossenschaft Verletztengeld.'])],
+'Gekündigt, und jetzt?':()=>[
+ VA('Herr S. ist gekündigt und fragt, wie es weitergeht. Ein Kollege rät zum Aufhebungsvertrag.',['per','doc'],['6 Jahre im Betrieb, 2 Kinder','Kündigung erhalten: 15.01.2027','Ende: 30.04.2027']),
+ VT(0,'Schritt 1: Er muss sich spätestens drei Monate vor dem Ende arbeitsuchend melden, also bis Ende Januar. Am besten sofort.','Arbeitsuchend melden',[['Kündigung','Fr, 15.01.',.08],['spätestens melden','Ende Januar',.22,'var(--amber)'],['Ende','Fr, 30.04.',.9]],[.22,.9,'3 Monate vor dem Ende']),
+ VP(1,'Schritt 2: Für Arbeitslosengeld braucht er 12 Monate Versicherung in den letzten 30 Monaten und eine Arbeitslosmeldung.','Anspruch?',[['Anwartschaft','12 in 30 Monaten','ok'],['Meldung','arbeitslos gemeldet','ok'],['Höhe mit Kind','67 % vom Netto','i']],['Anspruch auf Arbeitslosengeld','ok']),
+ VP(2,'Schritt 3: Ein Aufhebungsvertrag kann eine Sperrzeit bis zu zwölf Wochen auslösen, und der Kündigungsschutz ist weg.','Aufhebungsvertrag?',[['Sperrzeit','bis 12 Wochen','no'],['Kündigungsschutz','geht verloren','no']],['Abraten, vorher beraten lassen','no']),
+ VP(3,'Schritt 4: Während des Arbeitslosengelds zahlt die Agentur die Beiträge zu Kranken-, Pflege- und Rentenversicherung.','Weiter versichert',[['Kranken- und Pflegeversicherung','Agentur zahlt','ok'],['Rentenversicherung','Agentur zahlt','ok']],null),
+ VM('Merke: Früh arbeitsuchend melden, nichts vorschnell unterschreiben.','doc','3 Monate vorher melden','Aufhebungsvertrag: Sperrzeit droht',['Erst am letzten Arbeitstag melden','die Meldefrist läuft vorher','Arbeitsuchend melden: drei Monate vor dem Ende.'])]
 });
